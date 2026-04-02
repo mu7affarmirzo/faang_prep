@@ -138,13 +138,21 @@ The plan file should have this structure:
 If a `system-design/fundamentals/{topic}*.md` file already exists, skip this step.
 Otherwise, use `/concept` to generate the first foundational concept for Phase 1.
 
-### Step 4: Print the Roadmap
+### Step 4: Update the Dashboard
+
+After creating the plan, update the overall progress dashboard:
+- Run the same logic as `/dashboard` — scan `dsa/` folders, all `study-plans/*_plan.md` files, and `system-design/` directories
+- Write (or update) `study-plans/DASHBOARD.md` with current stats
+- This ensures the new topic appears immediately in the overall progress view
+
+### Step 5: Print the Roadmap
 
 After creating everything, show the user:
 1. What was created and where
 2. A clear "Start here" pointer to Phase 1, Step 1
-3. Explain that they can resume anytime by saying: **"Let's continue my {topic} study plan"**
-4. When they return, read the plan file, find where they left off, and pick up from there
+3. Explain that they can resume anytime by saying: **`/resume {topic}`**
+4. Mention they can check overall progress anytime with **`/dashboard`**
+5. When they return, read the plan file, find where they left off, and pick up from there
 
 ### Important Guidelines
 - Make the problems REAL LeetCode problems with actual numbers (e.g., "200. Number of Islands")

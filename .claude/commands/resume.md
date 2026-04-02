@@ -28,6 +28,11 @@ The user wants to resume their study plan for: **$ARGUMENTS**
      - Update the Session Log table
      - If all items in a phase are done, mark the phase as ✅ Completed in the Progress Tracker and advance "Current Phase"
 
-5. **After each step, ask:** "Ready for the next one, or want to stop here for today?"
+5. **Update the Dashboard:**
+   - After completing a step (or when the user stops for the day), update `study-plans/DASHBOARD.md`
+   - Scan `dsa/` folders, all `study-plans/*_plan.md` files, and `system-design/` directories
+   - Regenerate the dashboard with current stats so overall progress stays in sync
+
+6. **After each step, ask:** "Ready for the next one, or want to stop here for today?"
    - If they continue, proceed to the next unchecked item
-   - If they stop, summarize what was accomplished and what's next for their return
+   - If they stop, summarize what was accomplished, show a mini progress update (e.g., "Graphs: 4/8 phases, 6 problems solved"), and what's next for their return
